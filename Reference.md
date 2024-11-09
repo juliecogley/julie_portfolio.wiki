@@ -2,8 +2,8 @@
 
 ## Typescript
 
-Microsoftが開発した、javascriptの上位集合開発言語、Googleも使っています。
-(javaとjavascript (js) は関係無い。)
+Microsoftが開発した、javascriptの上位集合開発言語であるTypescript、Googleも社内でさんざん使っていると言われます。
+(所で、javaとjavascript (js) は無関係。)
 
 * https://learn.microsoft.com/ja-jp/training/modules/typescript-get-started/
 * https://ja.wikipedia.org/wiki/TypeScript - ウィキペディア
@@ -13,7 +13,7 @@ Microsoftが開発した、javascriptの上位集合開発言語、Googleも使�
 
 ## Deno
 
-Typescript, javascript, web-assembly を開発する時に使う、ツールチェーン。有名なNode.js作った人が作ったツール。開発を凄く便利且つ簡単にしてくれます。2024年10月にバージョン2が出たばかりですが、とてもよさそう。
+Typescript, javascript, web-assembly を開発する時に使う、ツールチェーン。有名なNode.js作った人[Ryan Dahl](https://en.wikipedia.org/wiki/Ryan_Dahl)が作ったツール。開発を凄く便利且つ簡単にしてくれます。2024年10月にバージョン2が出たばかりですが、とてもよさそう。
 
 * https://deno.com/blog/v2.0 - Oct 2024 リリース
 * https://ja.wikipedia.org/wiki/Deno - ウィキペディア
