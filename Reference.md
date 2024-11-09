@@ -7,3 +7,4 @@
 * https://zenn.dev/uki00a/books/effective-deno/viewer/about - Deno 1.x
 * https://zenn.dev/silloi/articles/e0428d8d29125f - Deno 2 リリース
 * https://zenn.dev/ame_x/articles/d1742e77fa1351 - Deno 2 とは
+* https://www.udemy.com/ja/topic/deno/ - Udemy 講座
