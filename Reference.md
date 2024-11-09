@@ -14,7 +14,7 @@ Microsoftが開発した、javascriptの上位集合開発言語であるTypescr
 
 ## Deno
 
-Typescript, javascript, web-assembly を開発する時に使う、ツールチェーン。有名なNode.js作った人[Ryan Dahl](https://en.wikipedia.org/wiki/Ryan_Dahl)氏が作ったツール。ウェブ開発を凄く便利且つ簡単にしてくれます。2024年10月にバージョン2が出たばかりですが、とてもよさそう。Deno社が提供しているホスティングサービスDeno Deployにて、当サイトを公開しています。
+Typescript, javascript, web-assembly を開発する時に使う、Windows、マック、Linuxで使えるツールチェーン。有名なNode.js作った人[Ryan Dahl](https://en.wikipedia.org/wiki/Ryan_Dahl)氏が作ったツール。ウェブ開発を凄く便利且つ簡単にしてくれます。2024年10月にバージョン2が出たばかりですが、とてもよさそう。Deno社が提供しているホスティングサービスDeno Deployにて、当サイトを公開しています。
 
 * https://deno.com/blog/v2.0 - Oct 2024 リリース
 * https://deno.com/deploy - ホスティング
