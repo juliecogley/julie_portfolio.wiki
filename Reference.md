@@ -1,3 +1,8 @@
 # Topics for Review and Study
 
-asdf
+## Deno
+
+* https://deno.com/blog/v2.0 - Oct 2024 リリース
+* https://ja.wikipedia.org/wiki/Deno - ウィキペディア
+* https://zenn.dev/uki00a/books/effective-deno/viewer/about - Deno 1.x
+* https://zenn.dev/ame_x/articles/d1742e77fa1351 - Deno 2 とは
