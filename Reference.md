@@ -9,3 +9,7 @@
 * https://zenn.dev/ame_x/articles/d1742e77fa1351 - Deno 2 とは
 * https://www.udemy.com/ja/topic/deno/ - Udemy 講座
 * https://maku.blog/p/d8s6fpz/
+
+## Typescript
+
+* https://www.udemy.com/course/typescript-complete/ - Udemy 講座
