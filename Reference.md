@@ -14,4 +14,5 @@
 
 * https://www.udemy.com/course/typescript-complete/ - Udemy 講座
 * https://qiita.com/mu-suke08/items/085cde8dbd797de64ccd
+* https://www.sejuku.net/blog/93230
 
