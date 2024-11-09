@@ -29,24 +29,3 @@ Sitemap priority - 1.0 highest, 0 lowest.
 
 https://phosphoricons.com/
 
-```mermaid
-graph LR
-      API((API)) -- asks --> Domain((Domain))
-      Domain((Domain)) -- asks --> Data((Data))
-      Domain((Domain)) -- holds --> UseCases
-      Domain((Domain)) -- holds --> ProviderInterfaces
-      Data((Data)) -- holds --> DataProviders
-
-      subgraph DataLayer
-            ConcreteDataProvider -- abstracts --> Sources((Data Sources))
-      end
-      
-      subgraph DomainLayer
-            ConcreteUseCase -- uses --> ConcreteProviderInterface
-            ConcreteProviderInterface -- generalizes --> ConcreteDataProvider
-      end
-
-      subgraph ApiLayer
-            ConcreteController -- uses --> ConcreteUseCase
-      end
-```
