@@ -12,6 +12,7 @@
 
 ## Typescript
 
+* https://learn.microsoft.com/ja-jp/training/modules/typescript-get-started/
 * https://ja.wikipedia.org/wiki/TypeScript - ウィキペディア
 * https://www.udemy.com/course/typescript-complete/ - Udemy 講座
 * https://qiita.com/mu-suke08/items/085cde8dbd797de64ccd
