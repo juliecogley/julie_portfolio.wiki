@@ -31,7 +31,7 @@ Lume (ルメ)は、Denoで開発された、Static Site Generator（SSG）の一
 
 * https://lume.land
 * https://vento.js.org
-* 
-* 
+* https://developer.mamezou-tech.com/tags/lume/
+* https://zenn.dev/fabon/articles/b388c84320a2f8
 
 
