@@ -21,7 +21,7 @@ You can see the projects that are linked to your git repo.
 The serve.ts file is the "entry point" for Deno Deploy, in other words, what it uses to act as a file server. 
 All you have to do is git push to main, and Deno Deploy will pick that up and publish. 
 
-Vento templates let you do things like "if" or "for". You can loop through pages, so that you can create, say, a <li> for each, making a list of blog pages. In the case of this site, we use that to make the array of images on the top page. For example, you can see `{{ for ...` or `{{ if ...` here: 
+Vento templates let you do things like "if" or "for". You can loop through pages, so that you can create, say, a `<li>` for each, making a list of blog pages. In the case of this site, we use that to make the array of images on the top page. For example, you can see `{{ for ...` or `{{ if ...` here: 
 
 ```
 {{ for item of search.pages(`type=showcase`, "order=asc") }}
