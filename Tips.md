@@ -1,6 +1,7 @@
 ### Localで閲覧する
 
-`> deno task lume --serve`
+`> deno task lume --serve` をしてから、
+http://localhost:3000
 
 ### Lume アップグレードする
 
