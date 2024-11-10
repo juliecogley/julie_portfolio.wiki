@@ -25,5 +25,13 @@ Typescript, javascript, web-assembly を開発する時に使う、Windows、マ
 * https://www.udemy.com/ja/topic/deno/ - Udemy 講座
 * https://maku.blog/p/d8s6fpz/
 
+## Lume
+
+Lume (ルメ)は、Denoで開発された、Static Site Generator（SSG）の一つ。静的HTML/CSS/JSサイトを作るのに、便利なツール。 サイトは1，2ページだけだったら不要だが、大きくなってくると、多数HTMLファイルがあると、不便になってしまいます。例えば、10通HTMLページに、Footerが全てのページにあるとして、編集するとなると10箇所編集しなければならない。SSG使えば、Footerテンプレートを作ることによって、10ページに同じTemplateを呼び出しして、一つのFooter Templateを編集すれば、サイトをリビルドすると、Template使っているページが全て変わる。Lume作ったオスカルさんが、Ventoと言う賢いTemplate言語も作っているので、当サイトで利用しています。
+
+* https://lume.land
+* https://vento.js.org
+* 
+* 
 
 
