@@ -12,7 +12,7 @@
 
 ### Site トップやアバウト 編集したい
 
-`src/index.vto`
+`src/index.vto`  
 `src/about.vto`
 
 
