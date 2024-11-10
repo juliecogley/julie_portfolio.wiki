@@ -27,5 +27,5 @@ VSCodeのExtensionも幾つかインストールした方が良い。各Extensio
 * YoavBls.pretty-ts-errors
 * ecmel.vscode-html-css
 
-良くデザインしているプログラマー用フォント、Ricty: 
+良くデザインされている日本語もOKなプログラマー用フォント、Ricty: 
 https://github.com/hakatashi/RictyDiminished-with-FiraCode
