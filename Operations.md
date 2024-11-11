@@ -16,7 +16,7 @@ Lumeプラグインにて、普段面倒な手作業を自動にしてくれる�
 
 サイトビルドする時、上記プラグインを使ってLumeが`_site`書き込みます。
 
-Deno Deploy（https://deno.com/deploy）にホスティングしています。ログインするのに、Githubユーザーとパスを使います。
+Deno Deploy <https://deno.com/deploy> にホスティングしています。ログインするのに、Githubユーザーとパスを使います。
 ログイン後、プロジェクトの一覧があり、Gitのリポに結びついていることが解ります。
 プロジェクトルートにある、`serve.ts`が、ウェブサーバーとして、Deployが使ってくれる。Deployのプロジェクトを作る時、Entry Pointを、そのファイルに指定すると、動作してくれる。
 公開は、mainブランチにプッシュするのみ。GitHubがそこでアクションを実行して、Deno Deployに渡す。Deployが、そこからアップしてくれる。
