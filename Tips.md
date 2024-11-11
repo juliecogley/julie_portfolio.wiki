@@ -62,4 +62,4 @@ Showcaseにパスワードかけたい場合、url に `/private/` を入れる�
 
 ### プライベート Showcase パスワード変更
 
-パスワードを変更したい場合、Deno Deployの関数を変更するとできる。Deno Deployのプロジェクト開いて、Settings撰んで、Environment Variablesセクションの変数を変更する。
+パスワードを変更したい場合、Deno Deployの関数を変更するとできる。Deno Deployのプロジェクト開いて、Settings撰んで、Environment Variablesセクションの `USER_1_PASS` 変数を変更する。
