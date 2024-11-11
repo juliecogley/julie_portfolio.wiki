@@ -54,3 +54,11 @@ Changelog <https://github.com/lumeland/lume/blob/main/CHANGELOG.md> を確認し
 
 Showcaseにパスワードかけたい場合、url に `/private/` を入れる。
 
+<img width="814" alt="JRC-Screenshot 2024-11-11 at 11 51 32" src="https://github.com/user-attachments/assets/1ae72b51-d3dc-4d1e-9c56-38f6e7f4bcbf">
+
+フォルダーは関係無く、urlを編集すれだけで、ＯＫです。プロジェクトルートにある`serve.ts`が、確認してくれます。
+
+<img width="814" alt="JRC-Screenshot 2024-11-11 at 11 54 17" src="https://github.com/user-attachments/assets/55564adc-1184-482a-be82-a9a897f17504">
+
+
+Password change
