@@ -24,12 +24,17 @@ Mainにプッシュするだけで、公開。
 Deno Deploy使って無料アカウントで公開していますので、Githubにログインしてから、Deno Deploy <https://deno.com/deploy> でログインするとGithub撰ぶ形でログインする。
 
 ### Lume アップグレードする
+Changelog <https://github.com/lumeland/lume/blob/main/CHANGELOG.md> を確認してから、
 
 `> deno task lume upgrade`
+
+時々、Breaking Changeがあるので、あるかどうか、確認してからの方が、リスク少ない。
 
 ### Site `<head>` 編集したい
 
 `src/_includes/layouts/base.vto`
+
+プラグインにて自動注入のものもある、例えば metaプラグインからogタグなど。
 
 ### Site トップやアバウト 編集したい
 
@@ -39,6 +44,10 @@ Deno Deploy使って無料アカウントで公開していますので、Github
 ### Site Showcase 編集したい
 
 `src/showcase/hogehoge.vto`  
+
+### Top画像リンクなし
+画像をリンクしたくない場合、Showcaseの .vto ファイルのFrontmatterを編集：
+
 
 
 Hide link
