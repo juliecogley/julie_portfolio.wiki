@@ -1,6 +1,9 @@
 ### Site operations は次の通り：
 
-Site folder and file structure has meaning. Lume works based on the deno.json and _config.ts files. 
+Siteのフォルダーとファイル構成は意味ある。基本、Lumeは`deno.json`と`_config.ts`ファイルで起動しています。
+
+まず、`deno.json`は、Denoに関する設定（Lume / Lume CMSのバージョンどれを使うか）とDeno のタスク定義（いわゆるマクロ）が入っています。また、`_config.ts`は色んなソフトを引っ張ってきて（Lume、Lume CMSやPluginなど）、ビルド前後で実行するスクリップトも定義する（サイトファイルのZIP、何らかのデータをＡＰＩから引っ張ってくる）。
+
 
 The _config.ts pulls in lume, lume cms, plugins, and runs scripts such as the one to zip the files, or pull holiday data. 
 
