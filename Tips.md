@@ -31,4 +31,5 @@ Mainにプッシュするだけで、公開。
 `src/showcase/hogehoge.vto`  
 
 
-
+Hide link
+Private
