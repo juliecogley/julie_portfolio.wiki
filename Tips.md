@@ -52,7 +52,7 @@ Changelog <https://github.com/lumeland/lume/blob/main/CHANGELOG.md> を確認し
 
 ### Showcaseパスワード保護
 
-Showcaseにパスワードかけたい場合、url に `/private/` を入れる。
+Showcaseにパスワードかけたい場合、url に `/private/` を入れる。逆のパターンもありえます、保護していたが、今はオープンにしたい場合、`/private/` を取り除くだけ。例えば `/showcase/private/hogehoge` を、`/showcase/hogehoge` に編集して保存するだけでＯＫ。
 
 <img width="814" alt="JRC-Screenshot 2024-11-11 at 11 51 32" src="https://github.com/user-attachments/assets/1ae72b51-d3dc-4d1e-9c56-38f6e7f4bcbf">
 
