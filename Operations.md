@@ -4,18 +4,15 @@ Siteのフォルダーとファイル構成は意味ある。基本、Lumeは`de
 
 まず、`deno.json`は、Denoに関する設定（Lume / Lume CMSのバージョンどれを使うか）とDeno のタスク定義（いわゆるマクロ）が入っています。また、`_config.ts`は色んなソフトを引っ張ってきて（Lume、Lume CMSやPluginなど）、ビルド前後で実行するスクリップトも定義する（サイトファイルのZIP、何らかのデータをＡＰＩから引っ張ってくる）。
 
+Lumeプラグインにて、普段面倒な手作業を自動にしてくれる。例えば：
 
-The _config.ts pulls in lume, lume cms, plugins, and runs scripts such as the one to zip the files, or pull holiday data. 
-
-Lume has various plugins that perform tasks that you would otherwise do manually. 
-
-* feed - makes an rss feed
-* sitemap - makes a sitemap.xml
-* lightningcss - optimizes your css, so it works with more browsers
-* metas - adds title, description, og etc to head
-* picture / transform images - allows you to automatically make src-set variants from a single image
-* brotli - compresses html and css using brotli, so you have index.html and index.html.br.
-* phosphor - allows easy to use icons, and you can see some on /about/.
+* feed - RSSフィードを立てる
+* sitemap - sitemap.xml組み込んでくれる
+* lightningcss - より多くのブラウザーで動作出来るようCSSオプティマイズしてくれる
+* metas - `<head>`に title, description, og など足してくれる
+* picture / transform images - 一つの画像からsrc-setバリアントを作ってくれる
+* brotli - html や css を圧縮して、結果 index.html も index.html.brがサイトファイルに出来る
+* phosphor - 使い安いアイコンを用意してくれる （/about/に使ってみた）
 
 When you generate the site it is built into _site, and the above plugins create various files and take various actions.
 
