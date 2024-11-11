@@ -21,7 +21,7 @@ Deno Deploy <https://deno.com/deploy> にホスティングしています。ロ
 プロジェクトルートにある、`serve.ts`が、ウェブサーバーとして、Deployが使ってくれる。Deployのプロジェクトを作る時、Entry Pointを、そのファイルに指定すると、動作してくれる。
 公開は、mainブランチにプッシュするのみ。GitHubがそこでアクションを実行して、Deno Deployに渡す。Deployが、そこからアップしてくれる。
 
-Vento templates let you do things like "if" or "for". You can loop through pages, so that you can create, say, a `<li>` for each, making a list of blog pages. In the case of this site, we use that to make the array of images on the top page. For example, you can see `{{ for ...` or `{{ if ...` here: 
+Ventoテンプレートの利用によって、if/thenやforを可能にしてくれます。例えば、存在しているページをループして、各ページに`<li>`を作り、ページの一覧を作成する。当サイトでは、このようなテクニックを使って、トップページの画像グリッドを作ります。次のコードに、`{{ for ...` や `{{ if ...` を見かける: 
 
 ```
 {{ for item of search.pages(`type=showcase`, "order=asc") }}
@@ -41,10 +41,10 @@ Vento templates let you do things like "if" or "for". You can loop through pages
 {{ /for }}
 ```
 
-How the site gets built is: 
+サイトのビルド段取りはこちら：
 
-1. You make edits, and do git commit / git push as usual, to main branch. 
-2. The github action deploy.yml runs, when it detects a push to main, then clones the repo, builds it, and deploys it to the named deno deploy project. 
-3. Deno Deploy receives the files, and serve.ts is set as the entrypoint, so it serves that. 
-4. People access the domain that is linked in the project, and Deno Deploy executes serve.ts, and the visitor sees the site. 
+1. 編集して、何時ものようにmainブランチに git commit / git push をする。 
+2. リポのGithub Action `deploy.yml` がmainにプッシュがあると実行され、リポの`git clone`をして、リポをGithubのビルドサーバにコピーして、Deno Deployプロジェクトに渡す。 
+3. Deno Deploy がファイルを受け、エントリーポイントが `serve.ts` になっているので、それをウェブサーバーとして実行する。
+4. ビジターがドメインにアクセスして、Deno Deploy が `serve.ts` 経由でファイルを表示する。
 
