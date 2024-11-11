@@ -45,10 +45,12 @@ Changelog <https://github.com/lumeland/lume/blob/main/CHANGELOG.md> を確認し
 
 `src/showcase/hogehoge.vto`  
 
-### Top画像リンクなし
-画像をリンクしたくない場合、Showcaseの .vto ファイルのFrontmatterを編集：
+### Top Showcase画像リンクなし
+画像をリンクしたくない場合、Showcaseの .vto ファイルのFrontmatterを編集して、 `hidelink: true` にする：
 
+<img width="814" alt="JRC-Screenshot 2024-11-11 at 11 48 28" src="https://github.com/user-attachments/assets/ab409bc6-c963-4264-8a60-7d521524ac23">
 
+### Showcaseパスワード保護
 
-Hide link
-Private
+Showcaseにパスワードかけたい場合、url に `/private/` を入れる。
+
