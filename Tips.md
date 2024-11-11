@@ -47,18 +47,18 @@ Changelog <https://github.com/lumeland/lume/blob/main/CHANGELOG.md> を確認し
 
 ### Top Showcase画像リンクなし
 画像をリンクしたくない場合、Showcaseの .vto ファイルのFrontmatterを編集して、 `hidelink: true` にする：
-
-<img width="814" alt="JRC-Screenshot 2024-11-11 at 11 48 28" src="https://github.com/user-attachments/assets/ab409bc6-c963-4264-8a60-7d521524ac23">
-
+  
+<img width="614" alt="JRC-Screenshot 2024-11-11 at 11 48 28" src="https://github.com/user-attachments/assets/ab409bc6-c963-4264-8a60-7d521524ac23">
+  
 ### Showcaseパスワード保護
-
+  
 Showcaseにパスワードかけたい場合、url に `/private/` を入れる。逆のパターンもありえます、保護していたが、今はオープンにしたい場合、`/private/` を取り除くだけ。例えば `/showcase/private/hogehoge` を、`/showcase/hogehoge` に編集して保存するだけでＯＫ。
-
-<img width="814" alt="JRC-Screenshot 2024-11-11 at 11 51 32" src="https://github.com/user-attachments/assets/1ae72b51-d3dc-4d1e-9c56-38f6e7f4bcbf">
-
+  
+<img width="614" alt="JRC-Screenshot 2024-11-11 at 11 51 32" src="https://github.com/user-attachments/assets/1ae72b51-d3dc-4d1e-9c56-38f6e7f4bcbf">
+  
 フォルダーは関係無く、urlを編集すれだけで、ＯＫです。プロジェクトルートにある`serve.ts`が、確認してくれます。
-
-<img width="814" alt="JRC-Screenshot 2024-11-11 at 11 54 17" src="https://github.com/user-attachments/assets/55564adc-1184-482a-be82-a9a897f17504">
+  
+<img width="614" alt="JRC-Screenshot 2024-11-11 at 11 54 17" src="https://github.com/user-attachments/assets/55564adc-1184-482a-be82-a9a897f17504">
 
 
 Password change
