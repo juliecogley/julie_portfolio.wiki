@@ -7,11 +7,11 @@ Siteのフォルダーとファイル構成は意味ある。基本、Lumeは`de
 Lumeプラグインにて、普段面倒な手作業を自動にしてくれる。例えば：
 
 * feed - RSSフィードを立てる
-* sitemap - sitemap.xml組み込んでくれる
+* sitemap - `sitemap.xml`組み込んでくれる
 * lightningcss - より多くのブラウザーで動作出来るようCSSオプティマイズしてくれる
-* metas - `<head>`に title, description, og など足してくれる
-* picture / transform images - 一つの画像からsrc-setバリアントを作ってくれる
-* brotli - html や css を圧縮して、結果 index.html も index.html.brがサイトファイルに出来る
+* metas - `<head>`に `title`, `description`,　`og` など足してくれる
+* picture / transform images - 一つの画像から`src-set`バリアントを作ってくれる
+* brotli - `html` や `css` を圧縮して、結果 `index.html` も `index.html.br` がサイトファイルに出来る
 * phosphor - 使い安いアイコンを用意してくれる （/about/に使ってみた）
 
 サイトビルドする時、上記プラグインを使ってLumeが`_site`書き込みます。
@@ -43,7 +43,7 @@ Ventoテンプレートの利用によって、if/thenやforを可能にして�
 
 サイトのビルド段取りはこちら：
 
-1. 編集して、何時ものようにmainブランチに git commit / git push をする。 
+1. 編集して、何時ものようにmainブランチに `git commit` / `git push` をする。 
 2. リポのGithub Action `deploy.yml` がmainにプッシュがあると実行され、リポの`git clone`をして、リポをGithubのビルドサーバにコピーして、Deno Deployプロジェクトに渡す。 
 3. Deno Deploy がファイルを受け、エントリーポイントが `serve.ts` になっているので、それをウェブサーバーとして実行する。
 4. ビジターがドメインにアクセスして、Deno Deploy が `serve.ts` 経由でファイルを表示する。
