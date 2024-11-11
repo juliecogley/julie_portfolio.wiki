@@ -14,12 +14,12 @@ Lumeプラグインにて、普段面倒な手作業を自動にしてくれる�
 * brotli - html や css を圧縮して、結果 index.html も index.html.brがサイトファイルに出来る
 * phosphor - 使い安いアイコンを用意してくれる （/about/に使ってみた）
 
-When you generate the site it is built into _site, and the above plugins create various files and take various actions.
+サイトビルドする時、上記プラグインを使ってLumeが`_site`書き込みます。
 
-Log into your Deno Deploy account with your Github credentials. https://deno.com/deploy
-You can see the projects that are linked to your git repo. 
-The serve.ts file is the "entry point" for Deno Deploy, in other words, what it uses to act as a file server. 
-All you have to do is git push to main, and Deno Deploy will pick that up and publish. 
+Deno Deploy（https://deno.com/deploy）にホスティングしています。ログインするのに、Githubユーザーとパスを使います。
+ログイン後、プロジェクトの一覧があり、Gitのリポに結びついていることが解ります。
+プロジェクトルートにある、`serve.ts`が、ウェブサーバーとして、Deployが使ってくれる。Deployのプロジェクトを作る時、Entry Pointを、そのファイルに指定すると、動作してくれる。
+公開は、mainブランチにプッシュするのみ。GitHubがそこでアクションを実行して、Deno Deployに渡す。Deployが、そこからアップしてくれる。
 
 Vento templates let you do things like "if" or "for". You can loop through pages, so that you can create, say, a `<li>` for each, making a list of blog pages. In the case of this site, we use that to make the array of images on the top page. For example, you can see `{{ for ...` or `{{ if ...` here: 
 
